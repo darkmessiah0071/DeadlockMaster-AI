@@ -31,7 +31,6 @@ Search any Deadlock player by Steam64 ID, Steam32 ID, or Steam vanity name. See:
 - **Monthly** — $7.99/mo — all 25 heroes, AI Coach, saved builds
 - **Yearly** — $69/yr — best value
 - **Lifetime** — $159 one-time
-- **Leave a review** — get 30 days Pro free
 
 ## Privacy
 
